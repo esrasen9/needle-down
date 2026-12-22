@@ -1,0 +1,12 @@
+@font-face{font-family:"Young Serif";src:url(YoungSerif.ttf)}
+@font-face{font-family:Figtree;src:url(Figtree.ttf);font-weight:300 900}
+*{box-sizing:border-box}
+body{margin:0;font:600 17px/1.6 Figtree,system-ui,sans-serif;color:#0F0F12;background:linear-gradient(#DDF0FF,#B4D6FB) fixed;min-height:100vh}
+main{max-width:720px;margin:0 auto;padding:48px 22px 80px}
+h1{font:400 clamp(38px,9vw,60px)/1.05 "Young Serif",serif;margin:0 0 10px}
+h2{font:400 25px/1.2 "Young Serif",serif;margin:34px 0 6px}
+p,li{color:#1C3A5C;margin:8px 0}ul{padding-left:20px}
+a{color:#0F0F12;font-weight:800}
+.card{background:#fff;border:3px solid #0F0F12;border-radius:24px;box-shadow:6px 6px 0 #0F0F12;padding:18px 24px;margin:26px 0}
+.red{box-shadow:6px 6px 0 #F0463C}
+nav{display:flex;gap:18px;margin-top:40px;flex-wrap:wrap}
